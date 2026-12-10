@@ -71,3 +71,7 @@ styles), and a line in [src/lib/tools.ts](src/lib/tools.ts) with its `devPort`. 
 that stores anything about a Person also needs a cron trigger that hands its own
 `purgePerson` to the kit's `runRemovals` (ADR-0003), and the kit's
 `migrations/hub_cursor.sql` in its migrations.
+
+An Own sign-in Tool (ADR-0006) keeps its own accounts, so it skips the `HUB` binding,
+`toolGuard` and the removals cron, and needs only its route, the kit's look and its line
+in `src/lib/tools.ts`.

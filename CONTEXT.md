@@ -17,7 +17,8 @@ who visits, signed in or not. The one page meant to be found by search.
 _Avoid_: Homepage, launcher, app selector, directory
 
 **Tool**:
-A small app of Nathan's that does one job, on the **Shelf**, **Open** or **Invite-only**.
+A small app of Nathan's that does one job, on the **Shelf**, **Open**, **Invite-only** or
+**Own sign-in**.
 Most live at a path under `swavely.lol`, each in its own repo and Worker; some live on
 their own domain (Jump Back In at `jumpbackin.show`) and their tile leads there. The
 family gift exchange is the first that lives here.
@@ -39,6 +40,12 @@ signing in happens when someone opens it, never before. Never indexed. Such a To
 still give its People a link others can use without signing in (MoveLink's Move link);
 whoever opens it is not thereby a Person.
 _Avoid_: Private, members-only, locked
+
+**Own sign-in**:
+A **Tool** anyone can use by signing in with that Tool's own accounts (SlopChop: GitHub).
+Those who do are not **People**: the Hub knows nothing of them and a **Hub Admin** cannot see or
+remove them. The one kind of Tool that may charge. Indexed like **Open** (ADR-0006).
+_Avoid_: Public, paid, SaaS, customer accounts
 
 **Person**:
 Someone the **Hub** knows: a name, and usually an email address. With an email they can
