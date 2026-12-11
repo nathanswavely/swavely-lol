@@ -46,6 +46,16 @@ export const TOOLS: Tile[] = [
     devPort: 4333,
   },
   {
+    name: 'Lancaster community tools',
+    blurb: 'The new local tools for finding events and people in Lancaster, side by side.',
+    href: '/lancaster',
+    access: 'open',
+    colour: 'gold',
+    mark: '🧭',
+    repo: 'https://github.com/nathanswavely/lancaster-tools',
+    devPort: 4334,
+  },
+  {
     name: 'Jump Back In',
     blurb: 'Finds the episode to pick a show back up from, without spoilers.',
     href: 'https://jumpbackin.show',

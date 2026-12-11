@@ -49,7 +49,7 @@ npm run dev                      # http://localhost:4331
 
 The seed is a made-up family; sign in as `homer@example.com` and the code is shown on
 the page. Run a Tool beside it (its own `npm run dev`, on the port its tile names in
-`src/lib/tools.ts`: gifts 4332, MoveLink 4333) and the binding finds
+`src/lib/tools.ts`: gifts 4332, MoveLink 4333, Lancaster community tools 4334) and the binding finds
 the Hub through Wrangler's dev registry; cookies ignore the port, so one sign-in covers
 both. Signing out from a Tool's page only works in production, where both share an
 origin.
